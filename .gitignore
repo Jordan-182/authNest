@@ -5,3 +5,6 @@
 
 # Backend env
 backend/.env
+
+# Frontend env
+frontend/.env
